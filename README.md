@@ -38,7 +38,7 @@ University of Lucknow
 ## 📬 Connect With Me
 
 - **LinkedIn:** [Ayushi Pandey](https://www.linkedin.com/in/ayushipandey26)
-- **GitHub:** [AyushiPandey26](https://github.com/ayushipandey26)
+- **GitHub:** [AyushiPandey26](https://github.com/AyushiPandey26)
 - **Portfolio:** [Live Website](https://ayushipandey26.github.io/Ayushi-Portfolio/)
 
 ---
