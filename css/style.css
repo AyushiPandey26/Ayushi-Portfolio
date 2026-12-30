@@ -1290,8 +1290,6 @@ button {
 }
 
 
-/* CUSTOM DOT + RING CURSOR */
-
 
 /* SMOOTH PURPLE CURSOR */
 
@@ -1339,4 +1337,17 @@ button {
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
+}
+
+/* Top Scroll Progress Bar */
+#scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background: linear-gradient(90deg, #a855f7, #6366f1, #22d3ee);
+    z-index: 99999;
+    box-shadow: 0 0 10px #a855f7;
+    transition: width 0.08s linear;
 }

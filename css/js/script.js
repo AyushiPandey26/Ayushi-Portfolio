@@ -178,3 +178,18 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 console.log("Ayushi Pandey Portfolio Loaded Successfully!");
+
+
+// Top Scroll Progress Bar
+window.addEventListener("scroll", function () {
+    const scrollProgress = document.getElementById("scroll-progress");
+
+    const scrollTop = document.documentElement.scrollTop;
+    const scrollHeight =
+        document.documentElement.scrollHeight -
+        document.documentElement.clientHeight;
+
+    const scrollPercentage = (scrollTop / scrollHeight) * 100;
+
+    scrollProgress.style.width = scrollPercentage + "%";
+});
